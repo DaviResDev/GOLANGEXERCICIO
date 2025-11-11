@@ -8,8 +8,7 @@ import (
 	"net/http"
 )
 
-// Substitua pela sua chave de API do Google Books
-const apiKey = "SUA_API_KEY_AQUI"
+const apiKey = AIzaSyBph6JiQhxFk2uizQ9E7re89WH4S35z0os
 
 func main() {
 	http.HandleFunc("/books", getBooksHandler)
